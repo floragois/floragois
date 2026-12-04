@@ -1,33 +1,28 @@
-# Hi, I'm Flora Gois
+# Hi, I’m Flora Gois
 
-I work at the intersection of fintech operations, customer success, payments, and digital assets. I have 7+ years of experience supporting customers and business partners across the U.S. and Latin America. My background spans high-volume customer support, fraud operations, KYC/KYB onboarding, institutional account management, cross-border payments, and customer-facing technical issue triage.
+I’m a fintech customer success and account management professional based in the Houston area, with 7+ years across customer operations, payments, digital assets, KYC/KYB, fraud operations, institutional accounts, and cross-border workflows in the U.S. and Latin America. I’m a U.S. permanent resident and do not require sponsorship.
 
-## What I bring
+I work best where customer communication, operational investigation, and cross-functional follow-through meet. My technical support experience is customer-facing: structured intake, first-line troubleshooting, evidence collection, clear documentation, and escalation to the responsible teams.
 
-- Customer-facing triage for payment, account, onboarding, and API-related questions
-- Clear incident documentation, customer updates, and escalation handoffs
-- Coordination with Payments, Product, Compliance, and Operations teams
-- Experience supporting institutional and enterprise customers across the U.S. and LATAM
-- Trilingual communication: Portuguese, English, and Spanish
+## Selected outcomes
+- Built customer-support foundations for Brazil at an international payments company; managed 50+ business relationships and 80–100 weekly inquiries, and helped reduce turnaround from four days to under one hour.
+- Managed 110+ institutional and high-net-worth accounts across LATAM and the U.S. in digital-asset workflows, supporting onboarding and OTC activity.
+- Supported 30+ institutional and enterprise onboardings and helped coordinate OTC and payment workflows.
+- Exceeded a LATAM P2P quarterly volume target by reaching 334% attainment in three months and building a network of 40+ merchants and partners.
+- Earlier customer support and fraud operations included 65+ daily interactions, 98% QA, and investigation of approximately 30 fraud cases per day.
 
-## Selected experience
-
-- At Higlobe, I helped build customer support for Brazil, managed 50+ business relationships, and handled 80–100 weekly inquiries. I contributed to reducing support turnaround from four days to under one hour.
-- At Ripio, I managed 110+ institutional accounts and supported onboarding, OTC activity, payment coordination, and client questions involving digital asset workflows.
-- At Virgo Wealth, I supported more than 30 institutional and enterprise onboardings and helped coordinate client and partner needs across OTC and payment workflows.
-
-## Portfolio repositories
-
-- [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): 12 operational workflows, a dedicated customer macro library, a U.S. KYB onboarding case, payment and OTC exception analysis, and simulated Slack/Jira documentation.
-- [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): Payment exception intake, triage, escalation, customer communication, and a synthetic ACH example.
-- [API Support Triage Playbook](https://github.com/floragois/api-support-playbook): API diagnostic intake, HTTP status triage, escalation handoff, and a synthetic validation example.
-
-These repositories contain sample runbooks and support documentation based on common fintech scenarios. Example data is synthetic. They demonstrate how I organize customer intake, investigate issues, communicate updates, and coordinate escalations. My API experience is customer-facing: I gather details, help with initial troubleshooting, document findings, and coordinate with technical teams. I do not present myself as a software engineer.
+## Portfolio projects
+- [Fintech Operations & GTM Portfolio](https://github.com/floragois/fintech-operations-portfolio): organized CS Operations, CSM/CRM, Web3 BD, KYC/Fraud playbooks and fictionalized case studies; historical metrics are anonymized and labeled.
+- [LeafLink dispensary financial operations case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LeafLink-Dispensary-Financial-Operations-Case.md): discovery, payment exception routing, reconciliation, and compliant escalation considerations.
+- [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): customer support workflows, macro library, synthetic KYB onboarding, payment/OTC exception scenarios, and simulated Slack/Jira documentation.
+- [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): payment exception intake, triage, escalation, and a synthetic ACH example.
+- [API Support Triage Playbook](https://github.com/floragois/api-support-playbook): API diagnostic intake, HTTP status triage, and synthetic validation example.
 
 ## Languages
-
-Portuguese (native) · English (fluent) · Spanish (fluent)
+Portuguese (native) · English (fluent) · Spanish (fluent/C1)
 
 ## Focus areas
+Customer Success · Account Management · Customer Operations · Payment Operations · Cross-Border Payments · Digital Assets · Institutional OTC · Client Onboarding · KYC/KYB · Fraud Operations · Incident and Escalation Management · API Support · CRM Hygiene · Process Documentation · LATAM
 
-Customer Operations · Technical Support · API Support · Payment Operations · Client Onboarding · KYC/KYB · Incident Management · Digital Assets
+## How I approach a case
+I clarify the customer impact, verify the evidence, identify the decision owner, set a realistic update expectation, and close the loop. Portfolio examples use synthetic data and are not presented as production engineering work.
