@@ -13,7 +13,7 @@ I work best where customer communication, operational investigation, and cross-f
 
 ## Portfolio projects
 - [Fintech Operations & GTM Portfolio](https://github.com/floragois/fintech-operations-portfolio): organized CS Operations, CSM/CRM, Web3 BD, KYC/Fraud playbooks and fictionalized case studies; historical metrics are anonymized and labeled.
-- [LeafLink dispensary financial operations case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/LeafLink-Dispensary-Financial-Operations-Case.md): discovery, payment exception routing, reconciliation, and compliant escalation considerations.
+- [Dispensary Payment Operations Case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/Dispensary-Payment-Operations-Case.md): proposed discovery, payment exception routing, reconciliation, and escalation plan based on an operator’s reported challenges; clearly labeled as a case proposal, not completed client work.
 - [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): customer support workflows, macro library, synthetic KYB onboarding, payment/OTC exception scenarios, and simulated Slack/Jira documentation.
 - [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): payment exception intake, triage, escalation, and a synthetic ACH example.
 - [API Support Triage Playbook](https://github.com/floragois/api-support-playbook): API diagnostic intake, HTTP status triage, and synthetic validation example.
