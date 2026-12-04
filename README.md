@@ -18,6 +18,7 @@ I work at the intersection of fintech operations, customer success, payments, an
 
 ## Portfolio repositories
 
+- [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): 12 operational workflows, a dedicated customer macro library, a U.S. KYB onboarding case, payment and OTC exception analysis, and simulated Slack/Jira documentation.
 - [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): Payment exception intake, triage, escalation, customer communication, and a synthetic ACH example.
 - [API Support Triage Playbook](https://github.com/floragois/api-support-playbook): API diagnostic intake, HTTP status triage, escalation handoff, and a synthetic validation example.
 
