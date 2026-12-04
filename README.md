@@ -11,18 +11,18 @@ I work best where customer communication, operational investigation, and cross-f
 - Exceeded a LATAM P2P quarterly volume target by reaching 334% attainment in three months and building a network of 40+ merchants and partners.
 - Earlier customer support and fraud operations included 65+ daily interactions, 98% QA, and investigation of approximately 30 fraud cases per day.
 
-## Portfolio projects
-- [Fintech Operations & GTM Portfolio](https://github.com/floragois/fintech-operations-portfolio): organized CS Operations, CSM/CRM, Web3 BD, KYC/Fraud playbooks and fictionalized case studies; historical metrics are anonymized and labeled.
-- [Dispensary Payment Operations Case](https://github.com/floragois/fintech-operations-portfolio/blob/main/projects/Dispensary-Payment-Operations-Case.md): proposed discovery, payment exception routing, reconciliation, and escalation plan based on an operator’s reported challenges; clearly labeled as a case proposal, not completed client work.
-- [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): customer support workflows, macro library, synthetic KYB onboarding, payment/OTC exception scenarios, and simulated Slack/Jira documentation.
-- [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): payment exception intake, triage, escalation, and a synthetic ACH example.
+## Selected portfolio
+- [Fintech, Crypto & Customer Success Operations Portfolio](https://github.com/floragois/fintech-operations-portfolio): focused index for CS Ops, crypto support, API operations, fraud/KYC, and client workflows.
+- [Crypto FraudOps Triage Workbench](https://github.com/floragois/fintech-operations-portfolio/tree/main/projects/crypto-fraudops-triage-workbench): fictional browser demo for ATO, social-engineering scams, and transfer-status triage; deterministic rules, no live data or automated account actions.
 - [API Support Triage Playbook](https://github.com/floragois/api-support-playbook): API diagnostic intake, HTTP status triage, and synthetic validation example.
+- [Payments Incident Triage Runbook](https://github.com/floragois/payments-incident-runbook): payment exception intake, triage, escalation, and a synthetic ACH example.
+- [Crypto, Web3 & OTC Operations Portfolio](https://github.com/floragois/crypto-otc-operations-playbook): customer support workflows, macro library, synthetic KYB onboarding, and payment/OTC exception scenarios.
 
 ## Languages
 Portuguese (native) · English (fluent) · Spanish (fluent/C1)
 
 ## Focus areas
-Customer Success · Account Management · Customer Operations · Payment Operations · Cross-Border Payments · Digital Assets · Institutional OTC · Client Onboarding · KYC/KYB · Fraud Operations · Incident and Escalation Management · API Support · CRM Hygiene · Process Documentation · LATAM
+CS Operations · Customer Success · API Support · Digital Asset Operations · KYC/KYB · Fraud Triage · Account Takeover · AML Escalations · Stablecoins · Cross-Border Payments · Institutional OTC · Client Onboarding · Incident Management · Process Documentation
 
 ## How I approach a case
 I clarify the customer impact, verify the evidence, identify the decision owner, set a realistic update expectation, and close the loop. Portfolio examples use synthetic data and are not presented as production engineering work.
